@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+build/
+*.zip
+*.mdx
+*.mdx.txt
+!tests/fixtures/*.mdx.txt

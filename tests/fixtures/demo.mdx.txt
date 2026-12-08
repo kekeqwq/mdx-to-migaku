@@ -1,0 +1,40 @@
+science
+<div class="entry">
+  <div class="webtop">
+    <span class="pos">noun</span>
+    <div class="phons_br"><span class="phon">/ˈsaɪəns/</span></div>
+    <div class="phons_n_am"><span class="phon">/ˈsaɪəns/</span></div>
+  </div>
+  <ol>
+    <li class="sense"><span class="def">study of the natural world</span><deft><chn>科学；自然科学</chn></deft>
+        <ul class="examples"><li><span class="x">An example.<xt><chn>例句不应该出现。</chn></xt></span></li></ul>
+    </li>
+    <li class="sense"><span class="def">a particular field of study</span><deft><chn>学科；科学门类</chn></deft></li>
+    <li class="sense"><span class="def">a definition with no Chinese translation</span></li>
+  </ol>
+  <div class="idioms"><span class="idm-g"><ol><li class="sense"><deft><chn>不要混入内嵌习语</chn></deft></li></ol></span></div>
+  <span class="unbox" unbox="wordorigin"><span class="box_title">Word Origin</span><span class="body">不要词源</span></span>
+</div>
+</>
+computer-science
+<div class="entry"><div class="webtop"><span class="pos">noun</span><div class="phons_br"><span class="phon">/kəmˌpjuːtə ˈsaɪəns/</span></div></div><ol><li class="sense"><span class="def">study of computers</span><deft><chn>计算机科学</chn></deft></li></ol></div>
+</>
+computer science
+@@@LINK=computer-science
+</>
+computing science
+@@@LINK=computer science
+</>
+art
+<div class="entry"><div class="webtop"><span class="pos">noun</span><div class="phons_br"><span class="phon">/ɑːt/</span></div><div class="phons_n_am"><span class="phon">/ɑːrt/</span></div></div><ol><li class="sense"><span class="def">creative activity</span><deft><chn>艺术</chn></deft></li></ol></div>
+<div class="entry"><div class="webtop"><span class="pos">verb</span><div class="phons_br"><span class="phon">/ɑːt/</span></div></div><ol><li class="sense"><span class="def">old form of are</span><deft><chn>（即 you are，对一人讲话时用）</chn></deft></li></ol></div>
+</>
+loop-a
+@@@LINK=loop-b
+</>
+loop-b
+@@@LINK=loop-a
+</>
+missing
+@@@LINK=not-in-source
+</>
